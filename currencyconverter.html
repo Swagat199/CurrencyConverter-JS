@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="currencyconverter.css">
+    <link rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+     integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" 
+     crossorigin="anonymous" 
+    referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="form">
+        <h1>Currency Converter</h1>
+        <div class="amount">
+            Enter Amount
+            <br>
+            <input type="text" placeholder="1" value="1">
+        </div>
+        <div class="from-to">
+            <div class="from">
+                From<br>
+            <img class="img1" id="1"
+            src="https://flagsapi.com/AE/flat/64.png">
+            <select class="drpdown-frm" id="1">
+            </select>
+            </div>
+            <i class="fa-solid fa-right-left" style="margin-top: 50px;"></i>
+            <div class="to">
+                To<br>
+            <img class="img2" id="2" src="https://flagsapi.com/AE/flat/64.png">
+            <select class="drpdown-to" id="2">
+            </select>
+            </div>
+        </div>
+        <div class="converter-val">
+            <p class="conv-val"> 1 AED = 1 AED </p>
+        </div>
+        <div >
+            <button class="btn">Get Exchange</button>
+        </div>
+    </div>    
+<script src="list.js"></script>
+<script src="currencyconverter.js"></script>
+</body>
+</html>

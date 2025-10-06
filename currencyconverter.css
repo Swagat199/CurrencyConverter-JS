@@ -1,0 +1,64 @@
+body{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 40px;
+    background-color: rgb(233, 188, 128);
+}
+
+.form{
+    background: #dac2c2;
+    height: 480px;
+    width: 350px;
+    border: 1px solid black;
+    border-radius: 15px;
+    margin: auto;
+    margin-top: 100px;
+    justify-items: center;
+}
+input
+{
+    height: 30px;
+    width: 300px;
+    border-radius: 10px;
+    border:1px solid rgb(100, 96, 88);
+    outline: none;
+    font-size: 20px;
+}
+
+img
+{
+    height:40px;
+    width:45px;
+    border-radius:20px;
+}
+i{
+    height: 10px;
+    width: 10px;
+}
+.from-to
+{
+    display: flex;
+    gap: 90px;
+    margin-top: 30px;
+    width: 300px;
+}
+select
+{
+    height: 30px;
+    width: 50px;
+    border-radius: 7px;
+}
+.conv-val
+{
+    margin-left: -150px;
+}
+.btn
+{
+    height:45px;
+    width:300px;
+    border-radius: 30px;
+    font-weight:bolder;
+    background-color: purple;
+    color: #00ff00;
+    font-size: large;
+    cursor: pointer;
+}
